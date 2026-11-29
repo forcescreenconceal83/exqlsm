@@ -1,0 +1,35 @@
+{
+  "name": "marketing-agent-skills",
+  "version": "2.3.0",
+  "description": "From customer evidence to marketing decisions and execution.",
+  "author": {
+    "name": "quocbao201104",
+    "url": "https://github.com/quocbao201104"
+  },
+  "homepage": "https://github.com/quocbao201104/marketing-agent-skills",
+  "repository": "https://github.com/quocbao201104/marketing-agent-skills",
+  "license": "MIT",
+  "keywords": ["marketing", "research", "positioning", "copywriting", "pricing"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Marketing Agent Skills",
+    "shortDescription": "From customer evidence to marketing decisions and execution.",
+    "longDescription": "Research customers, shape strategy, create marketing content, interpret results, and support evidence-grounded founder-led sales decisions. Includes a shared skill, specialist handbook, routing index, source references, and optional Python retrieval helpers.",
+    "developerName": "quocbao201104",
+    "category": "Productivity",
+    "brandColor": "#008477",
+    "composerIcon": "./assets/brand/logo.png",
+    "logo": "./assets/brand/logo.png",
+    "logoDark": "./assets/brand/logo-dark.png",
+    "capabilities": [],
+    "websiteURL": "https://github.com/quocbao201104/marketing-agent-skills",
+    "supportURL": "https://github.com/quocbao201104/marketing-agent-skills/issues",
+    "privacyPolicyURL": "https://github.com/quocbao201104/marketing-agent-skills/blob/main/PRIVACY.md",
+    "termsOfServiceURL": "https://github.com/quocbao201104/marketing-agent-skills/blob/main/TERMS.md",
+    "defaultPrompt": [
+      "Turn these customer interviews into a grounded synthesis.",
+      "Write a landing page using my approved positioning.",
+      "Help me decide the next justified step in this buyer situation."
+    ]
+  }
+}

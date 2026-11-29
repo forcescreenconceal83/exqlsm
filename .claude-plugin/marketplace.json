@@ -1,0 +1,16 @@
+{
+  "name": "marketing-agent-skills",
+  "owner": {
+    "name": "quocbao201104"
+  },
+  "metadata": {
+    "description": "Marketing Agent Skills for evidence-informed marketing work."
+  },
+  "plugins": [
+    {
+      "name": "marketing-agent-skills",
+      "source": "./",
+      "description": "Research customers, shape strategy, create marketing content, and interpret results."
+    }
+  ]
+}
